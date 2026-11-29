@@ -1,0 +1,146 @@
+/* Hallmark redesign — Dentist: hierarquia ClinicMaster, identidade terracota, fotografia original. */
+/* Critique: referência local de cinco imagens apenas para estudo; sem métricas fictícias ou alterações faciais. */
+:root{--hero-font:'Poppins','Inter', 'Lato',sans-serif;--hero-base:#fff8f4;--hero-tint:#f5d8cc;--hero-halo:#edb8a4;--hero-grid-line:rgba(166,60,45,.055);--hero-shadow:rgba(80,39,27,.16);--hero-faint:rgba(255,255,255,.72);--hero-cream:#fffdf9;--hero-stroke:rgba(166,60,45,.15);--hero-nav:#382b28;--hero-accent:#a63c2d;--hero-dark:#352b28;--hero-smile:#b9533f;--hero-wave:#b9533f;--hero-w:1240px;--hero-navshadow:rgba(53,43,40,.21)}
+/* Only the header and hero are reconstructed; other sections retain their previous typography and layout. */
+.header{background:var(--hero-cream);padding:0 0 18px;position:relative;z-index:20;font-family:var(--hero-font)}
+.header .wrap,.hero .wrap{width:min(var(--hero-w),calc(100% - 90px))}
+.top-contact{height:30px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted);padding-inline:24px}.top-contact a{display:flex;align-items:center;gap:7px;min-height:28px}.top-contact .brand-icon{width:14px;height:14px;color:var(--terra)}
+.nav-shell{min-height:72px;border:0;border-radius:14px;background:var(--hero-nav);color:var(--paper);padding:11px 24px;box-shadow:0 12px 22px -12px var(--hero-navshadow);gap:26px}
+.header .logo{font-family:var(--hero-font);font-weight:650;font-size:1.15rem;letter-spacing:-.035em;gap:9px}.header .logo .icon{width:39px;height:39px;color:var(--sand)}.header .logo small{color:var(--light);font-size:.73rem;letter-spacing:0;font-weight:400}
+.header nav{gap:clamp(14px,1.6vw,28px);font-size:.9rem;font-weight:500;margin-left:auto}.header nav a{color:var(--paper);position:relative;white-space:nowrap}.header nav a:hover,.header nav a[aria-current]{color:var(--sand)}.header nav a[aria-current]::after{content:'';position:absolute;bottom:5px;height:1px;background:var(--sand);left:0;right:0}.header .nav-cta{border-radius:12px;background:var(--hero-accent);min-height:47px;box-shadow:none;white-space:nowrap;font-size:.85rem}.header a:focus-visible,.header button:focus-visible{outline-color:var(--sand)}
+.hero{font-family:var(--hero-font);padding:0;min-height:0;background:radial-gradient(ellipse at 4% 7%,var(--hero-tint),transparent 25%),radial-gradient(ellipse at 94% 10%,var(--hero-tint),transparent 25%),radial-gradient(ellipse at 0% 96%,var(--hero-tint),transparent 27%),radial-gradient(ellipse at 56% 47%,var(--hero-cream),transparent 58%),var(--hero-base);isolation:isolate;overflow:clip}
+.hero-grid-surface{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(var(--hero-grid-line) 1px,transparent 1px),linear-gradient(90deg,var(--hero-grid-line) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(180deg,black 0%,rgba(0,0,0,.65) 70%,black);pointer-events:none}
+.hero .hero-grid{min-height:clamp(660px,43vw,815px);grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:25px;align-items:stretch;position:relative;z-index:1}
+.hero .hero-copy{align-self:center;padding:35px 0 112px 24px;z-index:5;animation:enter .6s var(--ease) both}
+.hero .hero-copy h1{font-family:var(--hero-font);font-weight:700;font-size:clamp(3.25rem,4.4vw,5.05rem);line-height:1.15;letter-spacing:-.042em;color:var(--hero-dark);max-width:11ch;overflow-wrap:normal}
+.smile-word{position:relative;display:inline-block;white-space:nowrap}.smile-mark{position:absolute;width:47%;height:auto;right:2%;bottom:-20px;color:var(--hero-smile);overflow:visible}
+.hero .hero-intro{font-size:clamp(.98rem,1.05vw,1.12rem);line-height:1.65;max-width:510px;margin-top:37px;border-inline-start:3px solid var(--hero-dark);padding:11px 16px;background:linear-gradient(90deg,var(--hero-tint),transparent);color:var(--hero-dark)}
+.hero .hero-actions{gap:13px;margin-top:27px;align-items:center}.hero .primary{min-height:56px;padding-inline:22px;border-radius:34px;background:var(--hero-accent);font-weight:600;font-size:.88rem;box-shadow:0 11px 24px -11px var(--hero-shadow)}.hero .text-link{font-size:.83rem;font-weight:500;text-decoration:none;display:inline-flex;align-items:center;gap:4px;min-height:44px;color:var(--hero-dark)}.hero .text-link .icon{width:17px;height:17px;color:var(--terra)}.hero .text-link:hover{text-decoration:underline;text-underline-offset:4px}
+.hero .hero-credential{margin-top:18px;font-size:.77rem;color:var(--hero-dark);gap:8px;line-height:1.6}.hero .credential-line{width:23px;background:var(--hero-smile)}.hero .reg{padding-left:10px;border-color:var(--hero-stroke)}
+.hero .hero-stage{min-height:0;align-self:stretch;margin-top:-30px;isolation:isolate;animation:enter .7s var(--ease) .08s both}
+.hero .halo{width:98%;top:22%;left:-4%;background:radial-gradient(ellipse at 45% 17%,var(--hero-halo),var(--hero-tint) 45%,transparent 76%);opacity:.76;box-shadow:none;filter:none}
+.hero .halo-ring{width:91%;left:0%;top:25%;border:1px solid var(--hero-faint);opacity:.8}.hero .ring-two{width:109%;left:-9%;top:16%;opacity:.55}
+.hero .photo-shadow{bottom:10%;width:68%;left:10%;background:radial-gradient(ellipse,var(--hero-shadow),transparent 70%)}
+.hero .hero-person{width:79%;height:99%;left:3%;bottom:-8%;z-index:2;object-fit:contain;object-position:center bottom;filter:drop-shadow(10px 18px 18px var(--hero-shadow))}
+.reference-photo{position:absolute;z-index:3;border-radius:50%;border:4px solid var(--hero-cream);overflow:hidden;aspect-ratio:1;box-shadow:0 12px 22px -9px var(--hero-shadow);animation:float-photo 6s ease-in-out infinite}.reference-photo img{width:100%;height:100%;object-fit:cover}.photo-a{width:20%;top:15%;left:0%}.photo-b{width:15%;top:28%;right:1%;animation-delay:-3s}
+.hero .brush-position{width:15%;left:-9%;top:48%;z-index:4}.hero .brush{animation-duration:6.5s;animation-delay:-2s}.hero .tooth-position{width:15%;right:1%;left:auto;top:43%;z-index:4}.hero .tooth{animation-duration:9s;animation-delay:-4s}.hero .float-object{filter:drop-shadow(7px 12px 9px var(--hero-shadow))}
+.hero-decor{position:absolute;z-index:2;pointer-events:none;animation:float 8s ease-in-out infinite;filter:drop-shadow(4px 10px 9px var(--hero-shadow))}.hero-decor img{width:100%}.outer-arch{left:2.7%;top:6%;width:clamp(74px,6.6vw,124px)}.outer-tooth{left:2.7%;bottom:13%;width:clamp(90px,8.8vw,166px);animation-duration:10.5s;animation-delay:-3s}
+.hero .appointment-note{display:flex;flex-direction:column;align-items:stretch;gap:13px;right:0;bottom:19%;width:224px;padding:17px 16px 15px;background:var(--hero-cream);border:1px solid var(--hero-faint);border-radius:15px;box-shadow:0 18px 32px -12px var(--hero-shadow);z-index:5}.note-heading,.note-info{display:flex;align-items:center;gap:10px}.hero .appointment-note strong{font-size:.92rem;font-weight:600}.hero .appointment-note small{font-size:.67rem}.note-info{border-top:1px solid var(--hero-stroke);padding-top:12px;font-size:.74rem}.hero .appointment-note .icon{width:22px;height:22px}.note-button{background:var(--hero-nav);color:var(--paper);min-height:41px;border-radius:9px;padding:8px 9px;font-size:.73rem;font-weight:500}
+.hero .motion-toggle{right:0;top:5%;font-size:.66rem;padding:9px;color:var(--hero-dark);z-index:7}.hero .hero-wave{height:clamp(104px,9.5vw,170px);z-index:6;bottom:-1px;fill:none}.wave-color{fill:var(--hero-wave)}.wave-paper{fill:var(--paper)}
+.motion-paused .hero-decor,.motion-paused .reference-photo{animation-play-state:paused}@keyframes float-photo{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(max-width:1450px){:root{--hero-w:1160px}.hero .hero-grid{min-height:680px}.hero .hero-copy{padding-left:4px}.hero .hero-stage{margin-top:-23px}.hero .hero-person{width:80%;left:5%}.hero .appointment-note{right:-1%;width:200px}.outer-arch,.outer-tooth{left:1.1%}.outer-tooth{bottom:9%;width:90px}.outer-arch{width:80px}}
+@media(max-width:1200px){.outer-arch,.outer-tooth{display:none}.header .wrap,.hero .wrap{width:calc(100% - 64px)}.hero .hero-grid{min-height:610px}.hero .hero-copy h1{font-size:clamp(3rem,5.2vw,4rem)}.hero .appointment-note{width:185px;right:-2%;bottom:17%}.header nav{gap:13px;font-size:.8rem}.header .logo{font-size:1rem}.header .nav-cta{font-size:.76rem;padding:9px 13px}}
+@media(max-width:1023px){.header .nav-cta{display:none}.hero .hero-grid{min-height:570px}.hero .appointment-note{display:none}.hero .hero-copy h1{font-size:clamp(2.8rem,5.5vw,3.8rem)}.hero .hero-person{width:95%;left:0%}.hero .photo-a{width:22%;left:0}.hero .photo-b{width:20%;right:0}.hero .brush-position{left:-2%;width:19%}.hero .tooth-position{width:18%}.hero .hero-copy{padding-bottom:94px}.hero .hero-actions{gap:8px}.hero .hero-credential{max-width:32ch}}
+@media(max-width:767px){.header{padding:10px 0 0;background:var(--hero-tint)}.top-contact{display:none}.header .wrap,.hero .wrap{width:calc(100% - 28px)}.nav-shell{border-radius:12px;min-height:62px;padding:8px 11px 8px 14px;gap:8px}.header .logo{font-size:.99rem;gap:6px}.header .logo .icon{width:29px;height:29px}.header .logo small{font-size:.67rem}.menu-toggle{display:grid;background:transparent;color:var(--paper);width:44px;height:44px;border-radius:8px}.header nav{top:76px;left:14px;right:14px;background:var(--hero-nav);padding:12px;gap:3px;border-color:var(--hero-nav)}.header nav a{min-height:44px;padding:10px 12px}.header nav a[aria-current]::after{display:none}.hero{background:radial-gradient(ellipse at 90% 1%,var(--hero-tint),transparent 33%),radial-gradient(ellipse at 10% 54%,var(--hero-cream),transparent 49%),var(--hero-base)}.hero-grid-surface{background-size:34px 34px}.hero .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);min-height:0;gap:0}.hero .hero-copy{padding:35px 9px 0;text-align:left}.hero .hero-copy h1{font-size:clamp(2.38rem,9.2vw,3.9rem);line-height:1.16;letter-spacing:-.035em;max-width:13ch}.hero .hero-copy h1 br{display:block}.smile-mark{width:43%;bottom:-13px}.hero .hero-intro{margin-top:24px;font-size:.92rem;line-height:1.6;max-width:100%;padding:9px 12px}.hero .hero-actions{margin-top:17px;gap:7px 14px}.hero .hero-actions .primary{max-width:100%;min-height:51px;font-size:.91rem}.hero .text-link{font-size:.82rem;min-height:36px}.hero .hero-credential{margin-top:8px;font-size:.72rem;gap:7px;max-width:none}.hero .reg{padding-left:8px}.hero .hero-stage{margin-top:12px;min-height:0;height:clamp(370px,110vw,515px)}.hero .hero-person{width:82%;left:9%;height:103%;bottom:-15%}.hero .halo{width:100%;left:0;top:22%}.hero .halo-ring{width:96%;left:2%;top:23%}.hero .ring-two{width:110%;left:-5%;top:16%}.hero .photo-a{width:23%;left:2%;top:22%;border-width:3px}.hero .photo-b{width:18%;right:1%;top:36%;border-width:3px}.hero .brush-position{left:-2%;top:65%;width:20%}.hero .tooth-position{right:0;top:62%;width:18%}.hero .motion-toggle{top:0;right:0;padding:8px;font-size:.65rem}.hero .hero-wave{height:62px}.hero .appointment-note{display:none}}
+@media(max-width:360px){.hero .hero-copy h1{font-size:2.2rem}.hero .hero-copy{padding-inline:4px}.hero .hero-stage{height:340px}.hero .hero-credential{font-size:.66rem}}
+@media(prefers-reduced-motion:reduce){.hero *,.hero *::before,.hero *::after{animation:none!important;transition:none!important}.hero .motion-toggle{display:none}}
+/* Final visual review: prevent collision between the live tooth and appointment card. */
+@media(min-width:1024px){.hero .tooth-position{right:-5%;top:8%;width:14%}.hero .appointment-note{width:226px}.hero .hero-person{height:106%;bottom:-8%}}
+@media(max-width:767px){.hero .hero-stage{height:clamp(310px,91vw,450px);margin-top:4px}.hero .hero-person{height:121%;bottom:-24%}.hero .photo-a{top:16%}.hero .photo-b{top:29%}.hero .brush-position{top:63%}.hero .tooth-position{top:58%}.hero .hero-wave{height:54px}}
+@media(max-width:360px){.hero .hero-stage{height:310px}}
+
+/* Experimental review without any 3D or third-party demo images. */
+.hero .medallion{display:grid;place-items:center;background:radial-gradient(circle at 33% 25%,#fffdf9 6%,#f8e5d9 70%,#ead0bd 100%);color:var(--hero-accent);box-shadow:0 15px 35px -13px rgba(88,41,27,.29),inset 0 0 0 1px rgba(166,60,45,.08)}
+.hero .medallion svg{width:58%;height:58%;display:block;filter:drop-shadow(0 2px 2px #b9533f18)}
+.hero .photo-a{left:2%}.hero .photo-b{right:0%}
+@media(max-width:767px){.hero .photo-a{left:2%}.hero .photo-b{right:1%}}
+
+/* Visual correction: line-art medallions and balanced portrait scale. */
+.hero .medallion svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;width:55%;height:55%;filter:none}
+.hero .medallion{background:radial-gradient(circle at 32% 24%,#fffdfb 0%,#fff6f0 58%,#f2ded0 100%);border-color:#fffdf9}
+.hero .hero-copy h1{font-weight:600;letter-spacing:-.035em}
+@media(min-width:1024px){.hero .hero-person{height:94%;width:73%;left:9%;bottom:0}.hero .halo{top:25%;width:92%;left:0}.hero .halo-ring{top:28%;width:85%;left:3%}.hero .ring-two{width:100%;left:-4%;top:19%}.hero .photo-a{width:16%;top:17%;left:3%}.hero .photo-b{width:13%;top:31%;right:1%}.hero .hero-wave{height:clamp(85px,7vw,125px)}}
+@media(max-width:767px){.hero .hero-person{height:103%;bottom:-8%;width:80%;left:10%}.hero .photo-a{width:20%;top:18%}.hero .photo-b{width:17%;top:32%}}
+
+
+/* Approved source files: transparent portraits, no frame or destructive crop. */
+.hero .hero-person.hero-person-cutout{width:81%;height:96%;left:7%;bottom:0;object-fit:contain;object-position:center bottom;border-radius:0;border:0;background:transparent;box-shadow:none;filter:none;z-index:2}
+.hero .photo-a{left:0;top:17%;z-index:4}.hero .photo-b{right:1%;top:31%;z-index:4}
+.about .about-person.about-person-cutout{inset:auto 8% 6%;width:84%;height:94%;object-fit:contain;object-position:center bottom;border-radius:0;background:transparent;box-shadow:none;filter:none;z-index:1}
+.about .orbit-link{z-index:4}
+@media(min-width:1024px){.hero .hero-person.hero-person-cutout{width:84%;height:100%;left:5%;bottom:0}.hero .appointment-note{bottom:17%}}
+@media(max-width:767px){.hero .hero-person.hero-person-cutout{width:86%;height:100%;left:7%;bottom:0}.hero .photo-a{left:1%;top:17%}.hero .photo-b{right:1%;top:33%}.about .about-person.about-person-cutout{height:92%;bottom:5%;width:84%;left:8%;right:8%}}
+
+/* Static WebP illustrations, layered as in the visual reference; no WebGL. */
+.hero .hero-decor{position:absolute;pointer-events:none;user-select:none;filter:drop-shadow(0 7px 9px rgba(73,47,36,.13));animation:decor-drift 7s ease-in-out infinite;transform-origin:center center}
+.hero .hero-decor img{display:block;width:100%;height:auto}
+.hero .outer-arch{z-index:2;left:2.8%;top:7%;width:clamp(68px,6.7vw,124px);animation-delay:-1.2s}
+.hero .outer-tooth{z-index:2;left:3.1%;bottom:12%;width:clamp(88px,8.2vw,154px);animation-duration:9s;animation-delay:-3s}
+.hero .stage-brush{z-index:4;inset:12% clamp(-115px,calc((1240px - 100vw)/4),0px) auto auto;width:clamp(66px,6.2vw,112px);animation-duration:8s;animation-delay:-2s}
+.hero .photo-a{width:21%;left:-1%;top:14%}.hero .photo-b{width:15%;right:0;top:27%}
+.about{background-image:url('assets/bg2.webp');background-repeat:no-repeat;background-position:right top;background-size:100% auto}
+@keyframes decor-drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.motion-paused .hero .hero-decor{animation-play-state:paused}
+@media(max-width:1450px){.hero .outer-arch{left:1.4%;width:clamp(65px,6vw,86px)}.hero .outer-tooth{left:1.2%;width:clamp(72px,7vw,105px)}}
+@media(max-width:1200px){.hero .outer-arch,.hero .outer-tooth{display:none}.hero .stage-brush{inset:9% 0 auto auto;width:14%}}
+@media(max-width:767px){.hero .stage-brush{inset:5% 1% auto auto;width:15%;z-index:4}.hero .photo-a{width:23%;left:1%;top:16%}.hero .photo-b{width:18%;right:1%;top:31%}.about{background-size:auto 65%;background-position:right top}}
+@media(prefers-reduced-motion:reduce){.hero .hero-decor{animation:none!important}}
+
+/* Hero composition: decoration replaces appointment card; photos follow the halo. */
+.hero .stage-brush{inset:auto -1% 18% auto;width:clamp(82px,7.3vw,132px);z-index:4}
+.hero .photo-a{left:8%;top:24%}
+.hero .photo-b{right:5%;top:36%}
+@media(max-width:1023px){.hero .stage-brush{inset:auto 0 16% auto;width:16%}.hero .photo-a{left:7%;top:23%}.hero .photo-b{right:4%;top:35%}}
+@media(max-width:767px){.hero .stage-brush{inset:auto 1% 14% auto;width:17%}.hero .photo-a{left:5%;top:24%}.hero .photo-b{right:5%;top:35%}}
+
+/* Sobre: orbital composition inspired by the reference, without extra cards. */
+.about .orbit-stage{isolation:isolate}
+.about .orbit-stage .ring-outer{inset:5% 5% 5% 5%;border:1px dashed rgba(166,60,45,.40)}
+.about .orbit-stage .ring-inner{inset:14% 5% 5% 14%;border:0;background:transparent}
+.about .orbit-stage .orbit-disc{inset:13% 4% 4% 13%;background:none;border:clamp(22px,3vw,42px) solid rgba(166,60,45,.075);border-radius:50%;mask-image:linear-gradient(160deg,#000 16%,#000 42%,transparent 85%);pointer-events:none}
+.about .about-person.about-person-cutout{inset:auto 1% 4% auto;width:83%;height:100%;object-fit:contain;object-position:center bottom;z-index:1;border:0;border-radius:0;filter:none;box-shadow:none}
+.about .orbit-link{width:54px;height:54px;background:#fffdf9;border:1px solid rgba(166,60,45,.06);box-shadow:0 13px 35px -9px rgba(53,43,40,.17);z-index:4}
+.about .orbit-ig{inset:15% auto auto 15%;transform:translate(-50%,-50%)}
+.about .orbit-wa{inset:30% auto auto 6%;transform:translate(-50%,-50%)}
+.about .orbit-link:hover{transform:translate(-50%,calc(-50% - 4px));background:var(--terra);color:#fff}
+.about .orbit-caption{inset:auto 1% 11% auto;transform:none;min-width:185px;text-align:left;padding:15px 19px;border-radius:12px;border:1px solid rgba(166,60,45,.065);background:#fffdf9;box-shadow:0 20px 50px -15px rgba(53,43,40,.20);font-family:var(--hero-font);font-weight:600}
+.about .orbit-caption small{margin-top:4px;color:var(--terra);font-size:.78rem}
+@media(max-width:767px){.about .orbit-stage{width:min(100%,410px);min-height:0;aspect-ratio:1}.about .orbit-stage .ring-outer{inset:6%}.about .orbit-stage .orbit-disc{inset:14% 5% 5% 14%;border-width:22px}.about .about-person.about-person-cutout{width:84%;height:98%;inset:auto 1% 4% auto}.about .orbit-link{width:46px;height:46px}.about .orbit-ig{left:16%;top:16%}.about .orbit-wa{left:7%;top:32%}.about .orbit-caption{right:0;bottom:8%;min-width:148px;padding:11px 14px;font-size:.79rem}.about .orbit-caption small{font-size:.69rem}}
+
+/* Unify header and hero; maintain the approved lower-right decoration. */
+.header{background:radial-gradient(ellipse at 4% 100%,var(--hero-tint),transparent 30%),radial-gradient(ellipse at 94% 100%,var(--hero-tint),transparent 30%),var(--hero-base);padding:0 0 10px}
+.header .top-contact{height:28px}
+.hero .stage-brush{inset:auto -1% 18% auto;width:clamp(82px,7.3vw,132px);z-index:4}
+.hero .photo-a{left:8%;top:24%}
+.hero .photo-b{right:5%;top:36%}
+@media(max-width:1023px){.hero .stage-brush{inset:auto 0 16% auto;width:16%}.hero .photo-a{left:7%;top:23%}.hero .photo-b{right:4%;top:35%}}
+@media(max-width:767px){.header{padding:10px 0 0;background:radial-gradient(ellipse at 90% 0,var(--hero-tint),transparent 80%),var(--hero-base)}.hero .stage-brush{inset:auto 1% 14% auto;width:17%}.hero .photo-a{left:5%;top:24%}.hero .photo-b{right:5%;top:35%}}
+
+/* Navbar V13: compact contact strip, centered navigation and continuous hero surface. */
+.header{padding:0;background:linear-gradient(90deg,rgba(166,60,45,.055) 1px,transparent 1px),linear-gradient(rgba(166,60,45,.055) 1px,transparent 1px),radial-gradient(ellipse at 4% 100%,var(--hero-tint),transparent 33%),radial-gradient(ellipse at 94% 100%,var(--hero-tint),transparent 33%),var(--hero-base);background-size:42px 42px,42px 42px,auto,auto,auto}
+.header .contact-strip{background:#fffdf9}
+.header .top-contact{height:40px;padding-inline:0;font-size:.72rem;color:var(--hero-dark)}
+.header .top-contact a{gap:8px;min-height:32px}
+.header .top-contact .brand-icon{width:14px;height:14px;fill:var(--hero-accent)}
+.header .contact-strip-right{display:flex;align-items:center;gap:24px;white-space:nowrap}
+.header .nav-shell{min-height:74px;padding:10px 22px 10px 25px;border:0;border-radius:16px;background:#4e2b2e;box-shadow:0 9px 20px -13px rgba(78,43,46,.35)}
+.header .logo{font-size:1.08rem;font-weight:700;letter-spacing:-.035em;gap:11px}
+.header .logo .icon{width:37px;height:37px;color:#efb7a8}
+.header .logo small{font-size:.62rem;letter-spacing:.065em;text-transform:uppercase;font-weight:500;color:#f6e6df;margin-top:4px}
+.header nav{font-size:.83rem;font-weight:600;gap:clamp(17px,1.8vw,27px)}
+.header nav a{color:#fffaf3}
+.header nav a:hover{color:#efb7a8}
+.header .nav-cta{background:#a63c2d;min-height:46px;border-radius:12px;padding:11px 20px;font-size:.82rem;font-weight:600}
+.header .nav-cta:hover{background:#873024}
+@media(min-width:1024px){.header .nav-shell{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);column-gap:18px}.header .logo{justify-self:start}.header nav{margin:0;justify-self:center}.header .nav-cta{justify-self:end}}
+@media(min-width:768px) and (max-width:1023px){.header .nav-shell{display:flex;gap:15px;padding-inline:16px}.header nav{margin-left:auto;gap:14px;font-size:.78rem}.header .logo{font-size:.98rem}.header .nav-cta{display:none}}
+@media(max-width:767px){.header{padding:9px 0 0}.header .contact-strip{display:none}.header .nav-shell{display:flex;min-height:63px;gap:8px;padding:8px 10px 8px 13px;border-radius:13px}.header .logo{font-size:.98rem;gap:7px}.header .logo .icon{width:29px;height:29px}.header .logo small{font-size:.59rem}.header .menu-toggle{margin-left:auto}.header nav{top:77px;background:#4e2b2e;margin:0;gap:3px}.header nav a{padding:10px 12px;min-height:44px}.header .nav-cta{display:none}}
+
+/* V14: sticky navigation; the desktop contact strip scrolls out of view. */
+.header{position:sticky;top:-40px;z-index:100}
+html{scroll-padding-top:86px}
+@media(max-width:767px){.header{top:0}html{scroll-padding-top:85px}}
+
+/* V16: only the colored navigation pill is visible during scroll. */
+.header{background:transparent;box-shadow:none}
+.header .nav-shell{background:#4e2b2e}
+@media(max-width:767px){.header{background:transparent}}
+
+/* V17: the hero itself extends behind the sticky navigation, not the header. */
+:root{--hero-nav-overlap:74px}
+.header{background:transparent;box-shadow:none}
+.hero{margin-top:calc(-1 * var(--hero-nav-overlap));padding-top:var(--hero-nav-overlap)}
+/* Preserve the existing decorative positions relative to the content. */
+.hero .outer-arch{top:calc(7% + 69px)}
+.hero .outer-tooth{bottom:calc(12% - 9px)}
+@media(max-width:767px){:root{--hero-nav-overlap:72px}.header{background:transparent}}
