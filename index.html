@@ -621,6 +621,45 @@ body{font-family:Geist,"Geist",system-ui,sans-serif}
 @media(min-width:64em){.placas{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .sobre-midia:has(.apoio img[src=""]) .apoio{display:none}.local .linha-2:empty{display:none}
 </style>
+<style id="acabamento-editorial">
+/* Acabamento editorial — revisão de contraste, escala, navegação e ritmo. */
+:root{--suave:color-mix(in oklab,var(--cor-texto) 83%,var(--cor-fundo));--sombra:0 2px 5px rgb(53 43 40/.07),0 18px 38px -22px rgb(53 43 40/.27),0 42px 86px -58px rgb(53 43 40/.23)}
+html{overflow-x:clip;scroll-padding-bottom:5rem}
+.topo.oculto{transform:none}
+.topo-linha::before{background:color-mix(in oklab,var(--cor-fundo) 94%,transparent)}
+.hero h1{letter-spacing:-.04em;line-height:1.08;overflow-wrap:break-word;text-wrap:balance;font-weight:510}
+.hero h1 em{font-style:normal;font-weight:700}
+.hero-frase{letter-spacing:-.035em;line-height:1.12;font-weight:450;font-style:normal}
+.hero-frase em{font-style:normal;font-weight:680}
+.identificacao{font-size:.875rem;line-height:1.5}
+.hero-local{margin-top:.3rem;font-size:.875rem}
+.hero .ligacao{padding-block:.5rem;text-underline-offset:.25em}
+.hero .ligacao svg{display:none}
+.hero .botao-1,.topo .botao-1{background:var(--acao);box-shadow:0 2px 4px rgb(53 43 40/.13),0 12px 26px -14px var(--acao)}
+.botao,.menu-botao,.menu a,.perguntas summary,.redes a{touch-action:manipulation}
+:where(a,button,summary):focus-visible{outline:2px solid var(--cor-marca);outline-offset:4px;transition:none!important}
+.escuro :where(a,button,summary):focus-visible{outline-color:var(--claro)}
+.sobre-midia{padding:1rem 1.5rem 2rem 0}
+.retrato{width:min(100%,29rem);margin-inline:auto;border-radius:1.25rem;outline:1px solid rgb(0 0 0/.10);outline-offset:-1px;box-shadow:var(--sombra)}
+.sobre .retrato img{object-position:50% 32%}
+.sobre-midia::before{display:none!important}
+.sobre h2,.diferenciais .cabeca h2{letter-spacing:-.035em}
+.sobre-texto .lead{line-height:1.55}
+.sobre-texto .lead~p.v{max-width:65ch}
+.placas{gap:clamp(1.5rem,4vw,4rem)}
+.placa,.placa:first-child{align-content:start;min-height:0;grid-row:auto;padding:1.65rem 0;border-radius:0;box-shadow:none;background:none;border-top:1px solid var(--claro-linha)}
+.placa::before{display:none}
+.placa .icone{background:none;box-shadow:none;padding:.35rem;border-radius:0;color:var(--claro)}
+.placa h3,.placa:first-child h3{font-size:clamp(1.5rem,2.2vw,2rem);font-weight:550;line-height:1.18;letter-spacing:-.025em}
+.placa p{max-width:50ch;font-size:1.02rem;line-height:1.6}
+.perguntas details{border-radius:.85rem;box-shadow:none;background:transparent;border-bottom:1px solid var(--linha)}
+.perguntas details[open]{background:color-mix(in oklab,var(--cor-superficie) 46%,transparent)}
+.perguntas summary{font-weight:550}
+@media(min-width:64em){.hero{--zona:min(77svh,49rem)}.dente-cena{left:55.5%;top:49%}.hero-grade{min-height:max(43rem,94svh)}.hero-dir{margin-top:3svh}.hero-frase{max-width:12ch}.hero-esq{padding-inline-end:.5rem}}
+@media(max-width:47.99em){.hero{--zona:clamp(14.5rem,70vw,20rem)}.hero-grade{padding-top:calc(var(--topo) + 1.4rem);gap:.8rem}.hero h1{font-size:clamp(2.05rem,8vw,2.85rem);max-width:15ch}.subtitulo{margin-top:1rem}.hero .acoes{margin-top:1.2rem;gap:.4rem .9rem}.hero .botao{min-height:3.15rem}.hero-frase{max-width:18ch;font-size:clamp(1.5rem,5.8vw,2rem)}.sobre-midia{padding:0 0 1.4rem}.retrato{width:min(100%,22rem)}.placas{gap:1rem}.placa,.placa:first-child{padding:1.2rem 0}.perguntas summary{padding-inline:.9rem}.resposta{padding-inline:.9rem}.hero-fundo::after{bottom:-40%}}
+@media(max-width:23em){.hero .acoes{align-items:flex-start;flex-direction:column}.hero .ligacao{min-height:2.75rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.topo,.botao,.botao::after,.bolha,.placa,.no,.mais{transition:none!important;animation:none!important}.dente-3d{display:none!important}.dente-estatico{opacity:1!important}}
+</style>
 </head>
 <body>
 <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -733,7 +772,7 @@ body{font-family:Geist,"Geist",system-ui,sans-serif}
         <ul class="dados-prof">
           <li data-item><svg class="icone" aria-hidden="true"><use href="#i-registro"/></svg><span class="v chave">CRO-BA 15094</span></li>
           <li data-item><svg class="icone" aria-hidden="true"><use href="#i-dente"/></svg><span class="v chave"></span></li>
-          <li data-item><svg class="icone" aria-hidden="true"><use href="#i-precisao"/></svg><span class="v chave">Graduação em Odontologia · UFBA</span></li>
+          <li data-item><svg class="icone" aria-hidden="true"><use href="#i-precisao"/></svg><span class="v chave">Graduação em Odontologia pela UFBA</span></li>
           <li data-item><svg class="icone" aria-hidden="true"><use href="#i-precisao"/></svg><span class="v chave">Formação em Periodontia</span></li>
           <li data-item><svg class="icone" aria-hidden="true"><use href="#i-precisao"/></svg><span class="v chave">Formação complementar em Endodontia</span></li>
         </ul>
@@ -979,7 +1018,8 @@ body{font-family:Geist,"Geist",system-ui,sans-serif}
     function fechar(){topo.classList.remove('aberto');document.body.style.overflow='';b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Abrir menu');}
     b.addEventListener('click',function(){var a=!topo.classList.contains('aberto');topo.classList.remove('oculto');topo.classList.toggle('aberto',a);b.setAttribute('aria-expanded',String(a));b.setAttribute('aria-label',a?'Fechar menu':'Abrir menu');document.body.style.overflow=a?'hidden':'';});
     todos('#menu a').forEach(function(a){a.addEventListener('click',fechar)});
-    document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar();});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&topo.classList.contains('aberto')){fechar();b.focus();}});
+    var largura=matchMedia('(min-width:64em)');largura.addEventListener('change',function(e){if(e.matches)fechar();});
   });
 
   tenta(function(){ /* JSON-LD só com campos preenchidos */
@@ -1042,7 +1082,7 @@ body{font-family:Geist,"Geist",system-ui,sans-serif}
     var url=v(D.modelo3d);if(url==='assets/dente.glb'&&/^https?:$/.test(location.protocol))url=new URL(url,location.href).href;
     if(!(/^https:\/\/[^\s<>"']+$/i.test(url)||/^http:\/\/(127\.0\.0\.1|localhost)(:\d+)?\/[^\s<>"']+$/i.test(url)))return;
     var reduz=matchMedia('(prefers-reduced-motion: reduce)').matches,cn=navigator.connection;
-    if(cn&&(cn.saveData||/2g$/.test(cn.effectiveType||'')))return;
+    if(reduz||cn&&(cn.saveData||/2g$/.test(cn.effectiveType||'')))return;
     var teste=document.createElement('canvas');if(!(teste.getContext('webgl2')||teste.getContext('webgl')))return;
     var leve=matchMedia('(max-width:63.99em)').matches||(navigator.hardwareConcurrency||8)<=4;
     var B='https://cdn.jsdelivr.net/npm/three\x400.170.0';
