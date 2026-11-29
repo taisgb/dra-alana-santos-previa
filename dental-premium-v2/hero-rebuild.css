@@ -66,12 +66,12 @@
 .hero .hero-decor img{display:block;width:100%;height:auto}
 .hero .outer-arch{z-index:2;left:2.8%;top:7%;width:clamp(68px,6.7vw,124px);animation-delay:-1.2s}
 .hero .outer-tooth{z-index:2;left:3.1%;bottom:12%;width:clamp(88px,8.2vw,154px);animation-duration:9s;animation-delay:-3s}
-.hero .stage-brush{z-index:4;left:-5%;top:49%;width:clamp(66px,6.2vw,112px);animation-duration:8s;animation-delay:-2s}
+.hero .stage-brush{z-index:4;inset:12% clamp(-115px,calc((1240px - 100vw)/4),0px) auto auto;width:clamp(66px,6.2vw,112px);animation-duration:8s;animation-delay:-2s}
 .hero .photo-a{width:21%;left:-1%;top:14%}.hero .photo-b{width:15%;right:0;top:27%}
 .about{background-image:url('../assets/bg2.webp');background-repeat:no-repeat;background-position:right top;background-size:100% auto}
 @keyframes decor-drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 .motion-paused .hero .hero-decor{animation-play-state:paused}
 @media(max-width:1450px){.hero .outer-arch{left:1.4%;width:clamp(65px,6vw,86px)}.hero .outer-tooth{left:1.2%;width:clamp(72px,7vw,105px)}}
-@media(max-width:1200px){.hero .outer-arch,.hero .outer-tooth{display:none}.hero .stage-brush{left:-2%;width:16%}}
-@media(max-width:767px){.hero .stage-brush{left:0;top:64%;width:17%;z-index:4}.hero .photo-a{width:23%;left:1%;top:16%}.hero .photo-b{width:18%;right:1%;top:31%}.about{background-size:auto 65%;background-position:right top}}
+@media(max-width:1200px){.hero .outer-arch,.hero .outer-tooth{display:none}.hero .stage-brush{inset:9% 0 auto auto;width:14%}}
+@media(max-width:767px){.hero .stage-brush{inset:5% 1% auto auto;width:15%;z-index:4}.hero .photo-a{width:23%;left:1%;top:16%}.hero .photo-b{width:18%;right:1%;top:31%}.about{background-size:auto 65%;background-position:right top}}
 @media(prefers-reduced-motion:reduce){.hero .hero-decor{animation:none!important}}
