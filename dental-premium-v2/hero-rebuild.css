@@ -44,3 +44,10 @@
 .hero .medallion svg{width:58%;height:58%;display:block;filter:drop-shadow(0 2px 2px #b9533f18)}
 .hero .photo-a{left:2%}.hero .photo-b{right:0%}
 @media(max-width:767px){.hero .photo-a{left:2%}.hero .photo-b{right:1%}}
+
+/* Visual correction: line-art medallions and balanced portrait scale. */
+.hero .medallion svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;width:55%;height:55%;filter:none}
+.hero .medallion{background:radial-gradient(circle at 32% 24%,#fffdfb 0%,#fff6f0 58%,#f2ded0 100%);border-color:#fffdf9}
+.hero .hero-copy h1{font-weight:600;letter-spacing:-.035em}
+@media(min-width:1024px){.hero .hero-person{height:94%;width:73%;left:9%;bottom:0}.hero .halo{top:25%;width:92%;left:0}.hero .halo-ring{top:28%;width:85%;left:3%}.hero .ring-two{width:100%;left:-4%;top:19%}.hero .photo-a{width:16%;top:17%;left:3%}.hero .photo-b{width:13%;top:31%;right:1%}.hero .hero-wave{height:clamp(85px,7vw,125px)}}
+@media(max-width:767px){.hero .hero-person{height:103%;bottom:-8%;width:80%;left:10%}.hero .photo-a{width:20%;top:18%}.hero .photo-b{width:17%;top:32%}}
