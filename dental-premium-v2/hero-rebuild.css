@@ -130,3 +130,8 @@
 .header{position:sticky;top:-40px;z-index:100}
 html{scroll-padding-top:86px}
 @media(max-width:767px){.header{top:0}html{scroll-padding-top:85px}}
+
+/* V16: only the colored navigation pill is visible during scroll. */
+.header{background:transparent;box-shadow:none}
+.header .nav-shell{background:#4e2b2e}
+@media(max-width:767px){.header{background:transparent}}
