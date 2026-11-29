@@ -1,0 +1,125 @@
+/* Hallmark — Dental Premium V2: continuidade visual com a hero aprovada. */
+/* Critique: eliminar a ruptura tipografica e os blocos vazios; preservar retrato, dados e interacoes aprovadas. */
+:root{
+  --dv2-surface:#fffaf6;--dv2-white:#fffdfb;--dv2-peach:#f6e5db;
+  --dv2-warm:#f9eee6;--dv2-ink:#352b28;--dv2-muted:#6b514a;
+  --dv2-wine:#4e2b2e;--dv2-wine-dark:#352528;--dv2-accent:#a63c2d;
+  --dv2-line:rgba(166,60,45,.14);--dv2-grid:rgba(166,60,45,.055);
+  --dv2-shadow:rgba(88,43,33,.12);--dv2-shadow-deep:rgba(63,33,30,.24);
+  --dv2-inverse:#fffaf3;--dv2-inverse-soft:#f5e0d7;--dv2-inverse-line:rgba(255,250,243,.20);
+  --dv2-title:clamp(2rem,3.35vw,3.55rem);--dv2-text:clamp(.94rem,1.05vw,1.06rem);
+}
+/* Scoped to the content below the hero. */
+main>.section,footer{font-family:var(--hero-font)}
+main>.section{padding-block:clamp(3.75rem,5.3vw,6.25rem)}
+main>.section .wrap,footer .wrap{width:min(var(--hero-w),calc(100% - 90px))}
+main>.section h2{font-family:var(--hero-font);font-size:var(--dv2-title);line-height:1.14;letter-spacing:-.042em;font-weight:600;max-width:20ch;text-wrap:balance}
+main>.section h3{font-size:clamp(1.05rem,1.42vw,1.3rem);line-height:1.35;letter-spacing:-.025em;font-weight:600}
+main>.section p{font-size:var(--dv2-text);line-height:1.75;color:var(--dv2-muted)}
+main>.section .primary{font-size:.87rem;font-weight:600;min-height:52px;padding:13px 23px;border-radius:34px;box-shadow:0 12px 25px -15px var(--dv2-shadow-deep)}
+/* Sobre: same orbital composition, more disciplined typography and credentials. */
+.about{background-color:var(--paper)}
+.about .about-grid{gap:clamp(2rem,5.2vw,5.5rem);grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.about .about-copy .lead{font-size:clamp(1.04rem,1.35vw,1.23rem);font-weight:500;color:var(--dv2-ink);line-height:1.55;margin:18px 0 14px;max-width:36ch}
+.about .about-copy>p:not(.lead){max-width:56ch}
+.about .credentials{gap:11px;margin:24px 0 28px}
+.about .credentials li{font-size:.88rem;line-height:1.5;gap:12px}
+.about .credentials .icon{box-sizing:content-box;padding:9px;width:22px;height:22px;background:var(--dv2-peach);border-radius:12px;stroke-width:1.55}
+/* Procedures: clinically specific line illustrations, restrained porcelain surfaces. */
+.procedures{position:relative;isolation:isolate;background:radial-gradient(ellipse at 92% 0%,var(--dv2-peach),transparent 52%),var(--dv2-warm);overflow:clip}
+.procedures::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(var(--dv2-grid) 1px,transparent 1px),linear-gradient(90deg,var(--dv2-grid) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(135deg,transparent 38%,black 90%)}
+.procedures .section-heading{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:end;gap:24px;margin-bottom:30px}
+.procedures .section-heading h2{max-width:17ch}
+.procedures .section-heading p{max-width:39ch;margin-left:auto}
+.procedures .procedure-grid{gap:22px}
+.procedures .procedure{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(100px,.62fr) minmax(0,1fr);align-items:center;gap:clamp(16px,2.1vw,30px);padding:clamp(19px,2vw,30px);min-height:210px;border:1px solid var(--dv2-line);border-radius:20px;background:var(--dv2-white);box-shadow:0 18px 42px -28px var(--dv2-shadow-deep);transition:background .28s,color .28s,border-color .28s,box-shadow .28s}
+.procedures .proc-illustration{position:relative;width:100%;max-width:174px;aspect-ratio:1;isolation:isolate;display:grid;place-items:center;border-radius:48% 43% 42% 47%;overflow:hidden;background:radial-gradient(circle at 28% 22%,var(--dv2-white),var(--dv2-peach) 70%,var(--sand));box-shadow:inset 0 0 0 1px var(--dv2-line)}
+.procedures .proc-illustration::before{content:'';position:absolute;inset:12%;border-radius:50%;border:1px dashed var(--dv2-line);z-index:-1}
+.procedures .medical-icon{width:62%;height:62%;stroke:var(--terra-dark);stroke-width:1.35;filter:drop-shadow(0 3px 2px var(--dv2-shadow));transition:transform .4s var(--ease)}
+.procedures .proc-content h3{font-size:clamp(1.18rem,1.65vw,1.55rem)}
+.procedures .proc-content p{font-size:clamp(.9rem,.98vw,1rem);line-height:1.65;margin-top:9px}
+.procedures .procedure-bottom{margin-top:26px;gap:18px}
+.procedures .procedure-bottom p{font-size:.89rem;max-width:61ch}
+@media(hover:hover) and (pointer:fine){
+  .procedures .procedure:hover{background:var(--dv2-wine);color:var(--dv2-inverse);border-color:var(--dv2-wine);box-shadow:0 22px 48px -23px var(--dv2-shadow-deep)}
+  .procedures .procedure:hover .proc-content p{color:var(--dv2-inverse-soft)}
+  .procedures .procedure:hover .medical-icon{transform:scale(1.07) rotate(-3deg)}
+}
+/* Approach: three real aspects of care in one open composition. */
+.approach{background:var(--dv2-white)}
+.approach .approach-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.approach .approach-grid>h2{max-width:24ch}
+.approach .approach-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
+.approach .approach-list>div{display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding:0 24px 0 0;border:0;border-right:1px solid var(--dv2-line);align-content:start}
+.approach .approach-list>div:last-child{border-right:0;padding-right:0}
+.approach .approach-list .icon{display:block;grid-row:auto;margin:0 0 20px;box-sizing:content-box;width:31px;height:31px;padding:17px;color:var(--dv2-accent);background:var(--dv2-peach);border-radius:18px;stroke-width:1.5;box-shadow:0 10px 24px -17px var(--dv2-shadow-deep)}
+.approach .approach-list p{grid-column:auto;margin:10px 0 0;font-size:.94rem;max-width:33ch}
+/* FAQ: real disclosure controls; open state has a clear but calm accent. */
+.faq{background:var(--dv2-surface)}
+.faq .faq-grid{grid-template-columns:minmax(0,.76fr) minmax(0,1fr);gap:clamp(2rem,5vw,5.5rem);align-items:start}
+.faq .faq-grid>div:first-child p{margin-top:16px;max-width:32ch}
+.faq .questions{border-top:1px solid var(--dv2-line)}
+.faq .questions details{border:0;border-bottom:1px solid var(--dv2-line);transition:background .2s}
+.faq .questions details:first-child{border-top:0}
+.faq .questions details[open]{background:var(--dv2-warm)}
+.faq .questions summary{min-height:67px;padding:15px 14px 15px 0;gap:18px;font-size:.96rem;font-weight:500;line-height:1.55;color:var(--dv2-ink)}
+.faq .questions details[open] summary{padding-left:15px;color:var(--terra-dark)}
+.faq .questions summary .icon{box-sizing:content-box;width:18px;height:18px;padding:8px;border-radius:50%;background:var(--dv2-peach);color:var(--dv2-accent);transition:transform .25s var(--ease),background .25s}
+.faq .questions details[open] p{padding:0 15px 19px;font-size:.92rem}
+@media(hover:hover) and (pointer:fine){.faq .questions summary:hover{color:var(--terra-dark)}}
+/* Final CTA: one action, same wine tone as the sticky navigation. */
+.contact{position:relative;isolation:isolate;overflow:clip;background:radial-gradient(ellipse at 95% 0%,var(--terra-dark),transparent 60%),linear-gradient(115deg,var(--dv2-wine-dark),var(--dv2-wine));color:var(--dv2-inverse)}
+.contact::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(var(--dv2-inverse-line) 1px,transparent 1px),linear-gradient(90deg,var(--dv2-inverse-line) 1px,transparent 1px);background-size:42px 42px;opacity:.23;mask-image:linear-gradient(110deg,transparent 30%,black 100%)}
+.contact .contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:clamp(26px,5vw,76px)}
+.contact h2{color:var(--dv2-inverse);max-width:14ch}
+.contact .contact-grid p{color:var(--dv2-inverse-soft);margin-bottom:20px;max-width:44ch}
+.contact .primary{background:var(--dv2-inverse);color:var(--dv2-wine);box-shadow:0 16px 32px -21px var(--dv2-wine-dark)}
+.contact .primary:hover{background:var(--dv2-peach)}
+.contact .social-text{color:var(--dv2-inverse-soft);margin-top:12px;font-size:.83rem}
+footer{background:var(--dv2-white);border-top:1px solid var(--dv2-line)}
+footer .footer-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;padding-block:24px}
+footer .footer-grid p{text-align:right;font-size:.76rem;line-height:1.6;max-width:50ch;justify-self:end}
+footer .logo{letter-spacing:-.025em}
+@media(max-width:1023px){
+  main>.section .wrap,footer .wrap{width:calc(100% - 48px)}
+  .procedures .procedure{grid-template-columns:minmax(0,1fr);align-content:start;min-height:0;gap:15px}
+  .procedures .proc-illustration{max-width:126px}
+  .approach .approach-list>div{padding-right:16px}
+}
+@media(max-width:767px){
+  main>.section{padding-block:clamp(2.85rem,9vw,3.65rem)}
+  main>.section .wrap,footer .wrap{width:calc(100% - 36px)}
+  main>.section h2{font-size:clamp(1.88rem,7.8vw,2.65rem);letter-spacing:-.04em;max-width:22ch;text-wrap:balance}
+  main>.section p{font-size:.94rem;line-height:1.7}
+  main>.section .primary{width:100%}
+  .about .about-grid,.procedures .section-heading,.faq .faq-grid,.contact .contact-grid{grid-template-columns:minmax(0,1fr);gap:23px}
+  .about .about-copy .lead{font-size:1.04rem;margin-top:15px}
+  .about .credentials li{font-size:.83rem}
+  .about .credentials .icon{width:20px;height:20px;padding:8px}
+  .procedures .section-heading{margin-bottom:22px;gap:12px}
+  .procedures .section-heading p{margin-left:0}
+  .procedures .procedure-grid{gap:13px}
+  .procedures .procedure{grid-template-columns:minmax(72px,.38fr) minmax(0,1fr);gap:15px;padding:16px;border-radius:16px}
+  .procedures .proc-content h3{font-size:1.15rem}
+  .procedures .proc-content p{font-size:.84rem;line-height:1.6;margin-top:6px}
+  .procedures .procedure-bottom{margin-top:22px;gap:13px}
+  .approach .approach-grid{gap:22px}
+  .approach .approach-list{grid-template-columns:minmax(0,1fr);gap:0}
+  .approach .approach-list>div{grid-template-columns:54px minmax(0,1fr);column-gap:15px;padding:17px 0;border-right:0;border-bottom:1px solid var(--dv2-line)}
+  .approach .approach-list>div:first-child{padding-top:0}
+  .approach .approach-list>div:last-child{border:0;padding-bottom:0}
+  .approach .approach-list .icon{grid-row:span 2;width:25px;height:25px;padding:13px;margin:0;border-radius:14px}
+  .approach .approach-list p{grid-column:2;font-size:.87rem;margin-top:5px}
+  .faq .questions summary{font-size:.87rem;min-height:65px;padding-right:4px;gap:11px}
+  .faq .questions summary .icon{width:16px;height:16px;padding:7px}
+  .faq .questions details[open] p{font-size:.87rem}
+  .contact .contact-grid{gap:14px}
+  .contact .social-text{justify-content:center}
+  footer .footer-grid{grid-template-columns:minmax(0,1fr);gap:14px;padding-block:22px}
+  footer .footer-grid p{text-align:left;justify-self:start}
+}
+@media(max-width:360px){main>.section .wrap,footer .wrap{width:calc(100% - 28px)}.procedures .procedure{grid-template-columns:minmax(60px,.35fr) minmax(0,1fr);padding:13px;gap:11px}}
+@media(prefers-reduced-motion:reduce){main>.section *,main>.section *::before,main>.section *::after{transition:none!important;animation:none!important}.procedures .procedure:hover .medical-icon{transform:none}}
+/* Keep the keyboard skip link out of the visual composition until focused. */
+.skip:not(:focus){opacity:0;pointer-events:none}
+.skip:focus{opacity:1;z-index:110}
