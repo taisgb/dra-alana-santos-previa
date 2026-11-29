@@ -96,3 +96,12 @@
 .about .orbit-caption{inset:auto 1% 11% auto;transform:none;min-width:185px;text-align:left;padding:15px 19px;border-radius:12px;border:1px solid rgba(166,60,45,.065);background:#fffdf9;box-shadow:0 20px 50px -15px rgba(53,43,40,.20);font-family:var(--hero-font);font-weight:600}
 .about .orbit-caption small{margin-top:4px;color:var(--terra);font-size:.78rem}
 @media(max-width:767px){.about .orbit-stage{width:min(100%,410px);min-height:0;aspect-ratio:1}.about .orbit-stage .ring-outer{inset:6%}.about .orbit-stage .orbit-disc{inset:14% 5% 5% 14%;border-width:22px}.about .about-person.about-person-cutout{width:84%;height:98%;inset:auto 1% 4% auto}.about .orbit-link{width:46px;height:46px}.about .orbit-ig{left:16%;top:16%}.about .orbit-wa{left:7%;top:32%}.about .orbit-caption{right:0;bottom:8%;min-width:148px;padding:11px 14px;font-size:.79rem}.about .orbit-caption small{font-size:.69rem}}
+
+/* Unify header and hero; maintain the approved lower-right decoration. */
+.header{background:radial-gradient(ellipse at 4% 100%,var(--hero-tint),transparent 30%),radial-gradient(ellipse at 94% 100%,var(--hero-tint),transparent 30%),var(--hero-base);padding:0 0 10px}
+.header .top-contact{height:28px}
+.hero .stage-brush{inset:auto -1% 18% auto;width:clamp(82px,7.3vw,132px);z-index:4}
+.hero .photo-a{left:8%;top:24%}
+.hero .photo-b{right:5%;top:36%}
+@media(max-width:1023px){.hero .stage-brush{inset:auto 0 16% auto;width:16%}.hero .photo-a{left:7%;top:23%}.hero .photo-b{right:4%;top:35%}}
+@media(max-width:767px){.header{padding:10px 0 0;background:radial-gradient(ellipse at 90% 0,var(--hero-tint),transparent 80%),var(--hero-base)}.hero .stage-brush{inset:auto 1% 14% auto;width:17%}.hero .photo-a{left:5%;top:24%}.hero .photo-b{right:5%;top:35%}}
