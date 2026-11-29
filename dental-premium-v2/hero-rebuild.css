@@ -75,3 +75,10 @@
 @media(max-width:1200px){.hero .outer-arch,.hero .outer-tooth{display:none}.hero .stage-brush{inset:9% 0 auto auto;width:14%}}
 @media(max-width:767px){.hero .stage-brush{inset:5% 1% auto auto;width:15%;z-index:4}.hero .photo-a{width:23%;left:1%;top:16%}.hero .photo-b{width:18%;right:1%;top:31%}.about{background-size:auto 65%;background-position:right top}}
 @media(prefers-reduced-motion:reduce){.hero .hero-decor{animation:none!important}}
+
+/* Hero composition: decoration replaces appointment card; photos follow the halo. */
+.hero .stage-brush{inset:auto -1% 18% auto;width:clamp(82px,7.3vw,132px);z-index:4}
+.hero .photo-a{left:8%;top:24%}
+.hero .photo-b{right:5%;top:36%}
+@media(max-width:1023px){.hero .stage-brush{inset:auto 0 16% auto;width:16%}.hero .photo-a{left:7%;top:23%}.hero .photo-b{right:4%;top:35%}}
+@media(max-width:767px){.hero .stage-brush{inset:auto 1% 14% auto;width:17%}.hero .photo-a{left:5%;top:24%}.hero .photo-b{right:5%;top:35%}}
