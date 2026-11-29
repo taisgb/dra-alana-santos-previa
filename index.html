@@ -809,6 +809,28 @@ html{overflow-x:clip;scroll-padding-bottom:5rem}
 .perguntas summary{overflow-wrap:anywhere}.redes a{min-width:44px;min-height:44px}
 @media(max-width:22.5em){.hero h1,.hero h1.longo{font-size:clamp(1.95rem,9vw,2.35rem)}.hero .acoes{align-items:stretch}.hero .botao-1{max-width:100%;padding-inline:1rem}.hero-frase{font-size:1.6rem}.topo .menu{max-height:calc(100svh - var(--topo));overflow-y:auto}}
 </style>
+<style id="agenda-editorial">
+/* Encerramento editorial: uma mensagem, um canal de agendamento e contato social secundário. */
+.agenda{border-radius:0;background:var(--profundo);padding-block:clamp(3.75rem,7.5vw,7rem);scroll-margin-top:calc(var(--topo) + 1rem)}
+.agenda::before{background:radial-gradient(ellipse at 95% 0%,color-mix(in oklab,var(--cor-marca) 34%,transparent),transparent 67%);z-index:-1}
+.agenda .agenda-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:clamp(2rem,8vw,8rem);align-items:center}
+.agenda .agenda-acao{grid-column:auto;min-width:0}
+.agenda h2{margin:0;max-width:12ch;font-size:clamp(2.6rem,5.2vw,5.25rem);font-weight:400;line-height:1.05;letter-spacing:-.038em;text-wrap:balance}
+.agenda h2 strong{font-weight:650}
+.agenda-info{min-width:0;scroll-margin-top:calc(var(--topo) + 1.5rem)}
+.agenda-texto{margin:0;max-width:41ch;font-size:clamp(1rem,1.4vw,1.25rem);line-height:1.65;color:color-mix(in oklab,var(--claro) 88%,var(--profundo))}
+.agenda .contatos{margin:1.65rem 0 0;display:flex;align-items:center}
+.agenda .contatos .botao{flex:none;min-height:3.4rem;max-width:100%;padding:.4rem 1.35rem .4rem .4rem;box-shadow:0 12px 26px -14px rgb(0 0 0/.28)}
+.agenda .redes{margin:1rem 0 0;display:flex;align-items:center}
+.agenda .redes a{display:inline-flex;align-items:center;justify-content:flex-start;gap:.65rem;width:auto;min-height:44px;height:auto;border-radius:.35rem;padding:.45rem 0;color:var(--claro);background:transparent;box-shadow:none;text-decoration:none;font-size:.92rem}
+.agenda .redes a .icone-marca{width:1.3rem;height:1.3rem}
+.agenda-handle{margin-left:.25rem;color:color-mix(in oklab,var(--claro) 76%,var(--profundo));font-size:.85rem}
+.agenda a:focus-visible{outline:2px solid var(--claro);outline-offset:4px}
+@media(hover:hover) and (pointer:fine){.agenda .redes a:hover{color:var(--claro);background:transparent;text-decoration:underline;text-underline-offset:.25em}}
+@media(max-width:63.99em){.agenda .agenda-grade{grid-template-columns:1fr;gap:1.4rem;align-items:start}.agenda h2{max-width:16ch}.agenda-texto{max-width:48ch}}
+@media(max-width:47.99em){.agenda{padding-block:3.25rem}.agenda .agenda-grade{gap:1.2rem}.agenda h2{font-size:clamp(2.25rem,9vw,3.1rem);max-width:13ch}.agenda .contatos{margin-top:1.35rem}.agenda .contatos .botao{width:100%;justify-content:center}.agenda .redes{margin-top:.8rem}}
+@media(prefers-reduced-motion:reduce){.agenda a{transition:none!important}}
+</style>
 </head>
 <body>
 <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -869,7 +891,7 @@ html{overflow-x:clip;scroll-padding-bottom:5rem}
       <a href="#diferenciais">Diferenciais</a>
       
       <a href="#perguntas">Dúvidas</a>
-      <a href="#local">Atendimento</a>
+      <a href="#agendar">Atendimento</a>
     </nav>
     <a class="botao botao-1 js-whatsapp" href="https://wa.me/5571991756844" target="_blank" rel="noopener"><span class="bolha"><svg class="icone-marca" aria-hidden="true"><use href="#i-whatsapp"/></svg></span>Agendar<span class="sr"> consulta pelo WhatsApp</span></a>
     <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
@@ -990,37 +1012,18 @@ html{overflow-x:clip;scroll-padding-bottom:5rem}
   </section>
 
   <section class="secao agenda escuro" id="agendar" aria-labelledby="agenda-titulo">
-    <img class="dente-fundo" alt="" width="640" height="800" loading="lazy" decoding="async" data-copia-dente>
     <div class="conteiner agenda-grade">
       <div class="agenda-acao">
         <h2 id="agenda-titulo">Agende sua <strong>consulta</strong></h2>
-        <ol class="etapas">
-          <li><p><span class="v">Fale com a Dra. Alana pelo WhatsApp.</span><span class="padrao">Você chama no WhatsApp e escolhe o melhor horário.</span></p></li>
-          <li><p><span class="v">Combine o horário e o local da consulta.</span><span class="padrao">Na consulta, converse com a equipe sobre suas necessidades.</span></p></li>
-          <li><p><span class="v">Receba uma avaliação e esclareça suas dúvidas.</span><span class="padrao">Esclareça as opções de tratamento antes de decidir.</span></p></li>
-        </ol>
+      </div>
+      <div class="agenda-info" id="local">
+        <p class="agenda-texto">A Dra. Alana atende em dois locais. Entre em contato para combinar o horário e o local mais conveniente para você.</p>
         <div class="contatos">
-          <a class="botao botao-1 js-whatsapp" href="https://wa.me/5571991756844" target="_blank" rel="noopener"><span class="bolha"><svg class="icone-marca" aria-hidden="true"><use href="#i-whatsapp"/></svg></span><span class="v">Agendar consulta</span><span class="padrao">Agendar consulta</span></a>
-          <a class="botao botao-2 js-tel" href="tel:"><svg class="icone" aria-hidden="true"><use href="#i-telefone"/></svg></a>
-          <a class="botao botao-2" href="mailto:"><svg class="icone" aria-hidden="true"><use href="#i-email"/></svg>E-mail</a>
+          <a class="botao botao-1 js-whatsapp" href="https://wa.me/5571991756844" target="_blank" rel="noopener"><span class="bolha"><svg class="icone-marca" aria-hidden="true"><use href="#i-whatsapp"/></svg></span>Agendar consulta</a>
         </div>
         <div class="redes">
-          <a class="js-url js-instagram" href="https://www.instagram.com/alanaosantos/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icone-marca" aria-hidden="true"><use href="#i-instagram"/></svg></a>
-          <a class="js-url" href="" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icone-marca" aria-hidden="true"><use href="#i-facebook"/></svg></a>
-          <a class="js-url" href="" target="_blank" rel="noopener" aria-label="TikTok"><svg class="icone-marca" aria-hidden="true"><use href="#i-tiktok"/></svg></a>
-          <a class="js-url" href="" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icone-marca" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+          <a class="js-url js-instagram" href="https://www.instagram.com/alanaosantos/" target="_blank" rel="noopener" aria-label="Acompanhar a Dra. Alana no Instagram"><svg class="icone-marca" aria-hidden="true"><use href="#i-instagram"/></svg><span>Instagram <span class="agenda-handle">@alanaosantos</span></span></a>
         </div>
-      </div>
-      <div class="local" id="local" data-grupo>
-        
-        <h3>Locais de atendimento</h3><p class="endereco-grande">Atendimento em dois locais</p>
-        <address>
-          <p class="endereco-grande v"></p>
-          <span class="linha-2"><span class="v"></span><span class="v"></span><span class="v"></span><span class="v"></span></span>
-          <p class="linha-info" data-item><svg class="icone" aria-hidden="true"><use href="#i-relogio"/></svg><span class="v chave">Combine o local e o horário diretamente pelo WhatsApp.</span></p>
-          <p class="linha-info" data-item><svg class="icone" aria-hidden="true"><use href="#i-pessoa"/></svg><span class="v chave"></span></p>
-        </address>
-        <a class="botao botao-2 js-whatsapp" href="https://wa.me/5571991756844" target="_blank" rel="noopener"><svg class="icone" aria-hidden="true"><use href="#i-rota"/></svg>Falar pelo WhatsApp</a>
       </div>
     </div>
   </section>
