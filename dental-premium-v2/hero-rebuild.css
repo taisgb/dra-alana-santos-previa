@@ -135,3 +135,12 @@ html{scroll-padding-top:86px}
 .header{background:transparent;box-shadow:none}
 .header .nav-shell{background:#4e2b2e}
 @media(max-width:767px){.header{background:transparent}}
+
+/* V17: the hero itself extends behind the sticky navigation, not the header. */
+:root{--hero-nav-overlap:74px}
+.header{background:transparent;box-shadow:none}
+.hero{margin-top:calc(-1 * var(--hero-nav-overlap));padding-top:var(--hero-nav-overlap)}
+/* Preserve the existing decorative positions relative to the content. */
+.hero .outer-arch{top:calc(7% + 69px)}
+.hero .outer-tooth{bottom:calc(12% - 9px)}
+@media(max-width:767px){:root{--hero-nav-overlap:72px}.header{background:transparent}}
