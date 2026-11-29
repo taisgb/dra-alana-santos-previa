@@ -51,3 +51,9 @@
 .hero .hero-copy h1{font-weight:600;letter-spacing:-.035em}
 @media(min-width:1024px){.hero .hero-person{height:94%;width:73%;left:9%;bottom:0}.hero .halo{top:25%;width:92%;left:0}.hero .halo-ring{top:28%;width:85%;left:3%}.hero .ring-two{width:100%;left:-4%;top:19%}.hero .photo-a{width:16%;top:17%;left:3%}.hero .photo-b{width:13%;top:31%;right:1%}.hero .hero-wave{height:clamp(85px,7vw,125px)}}
 @media(max-width:767px){.hero .hero-person{height:103%;bottom:-8%;width:80%;left:10%}.hero .photo-a{width:20%;top:18%}.hero .photo-b{width:17%;top:32%}}
+
+/* Preserve the original portrait, without cutout, resampling or facial retouch. */
+.hero .hero-person.hero-person-original{width:66%;height:82%;left:15%;bottom:8%;object-fit:cover;object-position:50% 30%;border-radius:48% 48% 12px 12px / 33% 33% 12px 12px;filter:none;box-shadow:0 24px 60px -24px rgba(53,43,40,.32);border:1px solid rgba(255,255,255,.6)}
+.hero .photo-a{left:4%;top:18%;z-index:4}.hero .photo-b{right:7%;top:31%;z-index:4}
+@media(min-width:1024px){.hero .hero-person.hero-person-original{height:84%;width:69%;left:13%;bottom:6%}.hero .appointment-note{bottom:17%}}
+@media(max-width:767px){.hero .hero-person.hero-person-original{width:74%;height:94%;left:13%;bottom:1%;object-position:50% 26%;border-radius:48% 48% 8px 8px / 30% 30% 8px 8px}.hero .photo-a{left:2%;top:17%}.hero .photo-b{right:2%;top:33%}}
